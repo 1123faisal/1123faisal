@@ -9,7 +9,6 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1123faisal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/1123faisal)
-[![Email](https://img.shields.io/badge/Email-faisalsistec@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalsistec@gmail.com)
 
 </div>
 
